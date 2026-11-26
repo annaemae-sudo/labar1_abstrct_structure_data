@@ -1,0 +1,6 @@
+M arr 3 15 20 30
+L dlist 1 100
+F list 2 20 35
+T mytree 3 10 20 30
+Q queue 1 30
+S stack 1 10
